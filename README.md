@@ -9,7 +9,7 @@ This repository contains two project folders:
 
 Datasets are not included in this repository. Download them
 
-- Ourproject dataset: [Diabetes Health Indicators (BRFSS 2015)](https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset). The preprocessing notebook expects it inside Ourproject/. no folder
+- Ourproject dataset: [Diabetes Health Indicators (BRFSS 2015)](https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset). there are 3 files download the last one that's called brfsss binary.The preprocessing notebook expects it inside Ourproject/. no folder
 - PapersProject dataset: [Pima Indians Diabetes Dataset](https://www.kaggle.com/datasets/kumargh/pimaindiansdiabetescsv). The preprocessing notebook expects it at this path: PapersProject/Dataset/.
 - Research paper: [Wiley paper, DOI 10.1155/2022/3078025](https://onlinelibrary.wiley.com/doi/10.1155/2022/3078025).
 
