@@ -1,0 +1,10 @@
+# Downloaded and generated datasets are kept local, not committed
+Ourproject/*.csv
+Ourproject/processed_data/
+PapersProject/Dataset/
+PapersProject/preprocessed_data/
+
+# Notebook and Python temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
